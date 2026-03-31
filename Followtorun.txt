@@ -1,0 +1,7 @@
+1. Open two terminal in the file location.
+2. 1st terminal create environment "pyhton  -m venv venv".
+3. Activate the environment " cd venv" & "cd Scripts\activate".
+4. Then cd..
+5. pip install -r requirements.txt.
+6. 1st terminal run_backend.bat
+7. 2nd terminal run_frontend.bat

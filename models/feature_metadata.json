@@ -1,0 +1,19 @@
+{
+  "feature_names": [
+    "transaction_amount",
+    "transaction_frequency",
+    "is_international",
+    "is_night_transaction",
+    "user_tx_count_24h",
+    "user_avg_amount_30d",
+    "user_std_amount_30d",
+    "user_international_ratio_30d",
+    "user_night_ratio_30d",
+    "user_merchant_diversity_30d",
+    "card_id",
+    "merchant_category",
+    "user_location",
+    "merchant_location",
+    "device_type"
+  ]
+}
